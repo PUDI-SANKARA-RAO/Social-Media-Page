@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Post Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+    textarea {
+      width: 80%;
+      height: 150px;
+      margin-bottom: 20px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      resize: none;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .linkedin { background-color: #0077b5; color: white; }
+    .instagram { background-color: #e1306c; color: white; }
+    .facebook { background-color: #3b5998; color: white; }
+  </style>
+</head>
+<body>
+  <h1>Write a Post for Social Media</h1>
+  <textarea id="postText" placeholder="Write your post here..."></textarea><br>
+  <button class="linkedin" onclick="simulatePost('LinkedIn')">Post to LinkedIn</button>
+  <button class="instagram" onclick="simulatePost('Instagram')">Post to Instagram</button>
+  <button class="facebook" onclick="simulatePost('Facebook')">Post to Facebook</button>
+
+  <script>
+    function simulatePost(platform) {
+      const text = document.getElementById('postText').value;
+      if (text.trim() === "") {
+        alert("Please write something to post!");
+      } else {
+        alert(`Your post: "${text}" has been sent to ${platform}`);
+      }
+    }
+  </script>
+</body>
+</html>
